@@ -1,0 +1,263 @@
+/* --- 1. Cài đặt chung --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+/* --- 2. HEADER --- */
+.header {
+    background-color: #fdfaf7; /* Màu nền kem nhạt như ảnh */
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+}
+
+.logo-img {
+    height: 45px;      /* Chỉnh số này nhỏ xuống (ví dụ 35px hoặc 40px) để logo bé lại */
+    width: auto;       
+    display: block;
+}
+
+.logo {
+    margin: 0;
+    padding: 0;
+}
+
+.nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+.nav a {
+    color: #333;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.nav-item.active a {
+    color: #8bc34a;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.price {
+    color: #8bc34a;
+    font-weight: bold;
+}
+
+.icon {
+  color: #cc2e2e;
+  font-size: 20px;
+}
+.icon:hover {
+  color: #4027ae;
+}
+
+.header-bottom {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.header-bottom h1 {
+    font-size: 60px;
+    color: #333;
+    font-weight: 700;
+}
+
+/* --- 3. SECTION ABOUT (Khối giới thiệu) --- */
+.section {
+    padding: 80px 80px;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+
+.about-text {
+    flex: 1.2;
+}
+
+.about-text h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.about-text p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+/* --- 4. STATISTICS (Khối số liệu nền đen) --- */
+.stats {
+    background-color: #111;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%); /* Kỹ thuật tràn viền 2 bên */
+}
+
+.stats-left {
+    flex: 1;
+}
+
+.stats-title {
+    font-size: 24px;
+    font-weight: bold;
+    max-width: 250px;
+}
+
+.stats-item {
+    text-align: center;
+    flex: 1;
+}
+
+.stats-number {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.plus {
+    font-size: 30px;
+    color: #fff;
+}
+
+.stats-item p {
+    font-size: 14px;
+    color: #ccc;
+    margin-top: 5px;
+}
+
+/* --- 5. FOOTER --- */
+.footer {
+    background-color: #000;
+    color: #fff;
+    padding: 80px 80px 20px;
+    margin-bottom: 0; 
+    border: none;  }    
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr; /* Chia 4 cột */
+    gap: 40px;
+    border-bottom: 1px solid #222;
+    padding-bottom: 60px;
+}
+
+.footer-logo-img {
+    height: 50px;       
+    width: auto;        
+    margin-bottom: 20px; 
+    display: block;
+}
+
+
+.footer-col.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+}
+
+.footer-col.brand p {
+    color: #bbb;         
+    font-style: italic;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+.footer-col a {
+    color: #bbb;
+    font-size: 14px;
+}
+
+.footer-col a:hover {
+    color: #8bc34a;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+    font-size: 14px;
+    color: #888;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+}
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .header-top,
+  .stats,
+  .footer-top {
+    padding: 10px 20px;
+  }
+
+  .about {
+    padding: 0 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-top {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .stats {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-top {
+    flex-direction: column;
+  }
+}
